@@ -45,3 +45,48 @@ Create the HelloWorld class
 Save the file
 
 _Note: if VSCode reports an error on the package hello; line then simply close VSCode and restart it._
+
+## Compile the file
+
+Now that we have the HelloWorld.java file written, we need to be able to compile it.
+
+FRC is using Gradle to compile and deploy code starting with the 2019 season, so we will do the same.
+
+Right-click on the “HelloWorld” folder and select “New File”
+
+Name the file **build.gradle**
+
+Add the java plugin
+    apply plugin: 'java'
+
+Add the repositories to use
+    repositories {
+        jcenter()
+    }
+
+Save the changes
+
+Now build your project
+
+Right-click on the HelloWorld folder and select **Open in Terminal**
+
+Execute: `./gradlew clean build`
+
+This will create a “build” folder that will contain the class files and the jar file.
+
+Now we would like to be able to run our code, so we need to add the following lines to our build.gradle file
+
+    apply plugin:'application'
+    mainClassName = "hello.HelloWorld"
+
+Save the changes
+
+Execute: `./gradlew run`
+
+You should see something like the following:
+
+    > Task :run
+    Hello World!
+
+    BUILD SUCCESSFUL in 1s
+    2 actionable tasks: 1 executed, 1 up-to-date
