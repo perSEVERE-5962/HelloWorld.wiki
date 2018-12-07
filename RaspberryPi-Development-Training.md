@@ -44,7 +44,7 @@ Create the HelloWorld class
 
 Save the file
 
-_Note: if VSCode reports an error on the package hello; line then simply close VSCode and restart it._
+_Note: if VSCode reports an error on the **package hello;** line then simply close VSCode and restart it._
 
 ## Compile the file
 
@@ -90,3 +90,7 @@ You should see something like the following:
 
     BUILD SUCCESSFUL in 1s
     2 actionable tasks: 1 executed, 1 up-to-date
+
+
+***
+_For the rest of the instructions see the document called **RaspberryPi Development Training** on our google drive in the Software folder_
